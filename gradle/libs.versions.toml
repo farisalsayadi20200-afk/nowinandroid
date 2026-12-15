@@ -213,3 +213,5 @@ nowinandroid-android-test = { id = "nowinandroid.android.test" }
 nowinandroid-hilt = { id = "nowinandroid.hilt" }
 nowinandroid-jvm-library = { id = "nowinandroid.jvm.library" }
 nowinandroid-root = { id = "nowinandroid.root" }
+update 
+android 
